@@ -53,3 +53,6 @@ print(result)
 ## Not
 
 Eğitim CSV'si yalnızca modeli eğitmek için kullanılır. Kullanıcı sorgularında sonuç CSV'den okunmaz; kaydedilmiş model dosyaları yüklenir ve istenen tarih için tahmin hesaplanır.
+
+Çalıştırmak için:
+<img width="753" height="806" alt="image" src="https://github.com/user-attachments/assets/9af42730-47ef-42ba-9ccf-387874e6da45" />
